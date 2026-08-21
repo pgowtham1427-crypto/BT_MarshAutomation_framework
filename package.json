@@ -1,0 +1,32 @@
+{
+  "name": "bt_marshautomation_framework",
+  "version": "1.0.0",
+  "description": "Test automation framework (UI + API) built with Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pgowtham1427-crypto/BT_MarshAutomation_framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pgowtham1427-crypto/BT_MarshAutomation_framework/issues"
+  },
+  "homepage": "https://github.com/pgowtham1427-crypto/BT_MarshAutomation_framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^5.9.3"
+  }
+}
